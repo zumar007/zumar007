@@ -9,6 +9,7 @@ Electronic Engineering undergraduate focusing on analog circuits, embedded hardw
 - **Software & Automation:** Python, C/C++, Linux, Docker, Git
 
 **Selected Hardware Projects**
+
 Check the pinned repositories below for full KiCad sources, schematics, BOMs, and fabrication releases.
 
 ---
